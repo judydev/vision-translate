@@ -1,0 +1,5 @@
+{
+  "name": "VisionTranslate",
+  "description": "Real-time in-browser video text translation using Gemini Vision API. Detects, translates, and overlays text on video frames.",
+  "requestFramePermissions": []
+}
